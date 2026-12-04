@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vera's Arte Casa</title>
+    <link rel="icon" type="image/png" href="imagens/favicon-16x16.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="inicio">
+
+    <!-- CABEÇALHO -->
+    <header class="cabecalho">
+        <div class="container-logo">
+            <a href="#inicio">
+                <img src="imagens/logotipo.png" alt="Logomarca Vera's Arte Casa" class="logo-topo">
+            </a>
+        </div>
+        <h1>Trabalhos Artesanais</h1>
+        <p class="subtitulo">Feitos com amor e carinho para o seu lar.</p>
+        <a href="#produtos" class="botao">Ver Coleção</a>
+    </header>
+
+    <!-- MENU -->
+    <nav>
+        <a href="#inicio">Início</a> |
+        <a href="#produtos">Produtos</a> |
+        <a href="#sobre">Sobre nós</a> |
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <main>
+        <!-- APRESENTAÇÃO -->
+        <section class="apresentacao">
+            <p class="etiqueta">FEITO COM CARINHO PARA VOCÊ</p>
+            <h2>Bem-vindo à Vera's Arte Casa!</h2>
+            <p>
+                Peças artesanais feitas com carinho, criatividade e dedicação para deixar sua casa ainda mais especial.
+            </p>
+        </section>
+
+        <!-- PRODUTOS -->
+        <section id="produtos" class="produtos">
+            <div class="titulo-secao">
+                <p class="etiqueta">NOSSA COLEÇÃO</p>
+                <h2>Conheça nossos produtos</h2>
+                <p>Encontre peças especiais para sua casa e seu dia a dia.</p>
+            </div>
+
+            <div class="grade-produtos">
+                <!-- PRODUTO 1 (COM GALERIA) -->
+                <article class="produto" id="produto-1">
+                    <div class="galeria-container">
+                        <button class="botao-seta seta-esq" onclick="mudarSlide('produto-1', -1)" aria-label="Foto anterior">❮</button>
+                        <img src="imagens/20261115_170101.jpg" 
+                             alt="Conjunto de mesa vermelho decorado" 
+                             class="foto-galeria" 
+                             data-fotos="imagens/20261115_170101.jpg, imagens/20261115_164942.jpg, imagens/20261115_170035.jpg, imagens/20261115_170024.jpg" 
+                             data-indice="0">
+                        <button class="botao-seta seta-dir" onclick="mudarSlide('produto-1', 1)" aria-label="Próxima foto">❯</button>
+                    </div>
+                    <div class="produto-info">
+                        <span class="categoria">Mesa posta</span>
+                        <h3>Conjunto de Mesa</h3>
+                        <p>Peças decorativas para deixar a sua mesa ainda mais bonita.</p>
+                        <p class="preco">Consulte o preço</p>
+                        <a href="https://wa.me/5569992038657?text=Olá!%20Tenho%20interesse%20no%20Conjunto%20de%20Mesa." class="botao-produto" target="_blank" rel="noopener noreferrer">
+                            Tenho interesse
+                        </a>
+                    </div>
+                </article>
+
+                <!-- PRODUTO 2 -->
+                <article class="produto">
+                    <img src="imagens/IMG-20261115-WA0013.jpg" alt="Jogo de mesa com estampa xadrez">
+                    <div class="produto-info">
+                        <span class="categoria">Decoração</span>
+                        <h3>Conjunto xadrez</h3>
+                        <p>Peças com estampa xadrez em vermelho e branco.</p>
+                        <p class="preco">Consulte o preço</p>
+                        <a href="https://wa.me/5569992038657?text=Olá!%20Tenho%20interesse%20no%20Conjunto%20xadrez." class="botao-produto" target="_blank" rel="noopener noreferrer">
+                            Tenho interesse
+                        </a>
+                    </div>
+                </article>
+
+                <!-- PRODUTO 3 -->
+                <article class="produto">
+                    <img src="imagens/IMG-20261115-WA0016 (1).jpg" alt="Caminha pet rosa com estampa floral">
+                    <div class="produto-info">
+                        <span class="categoria">Linha pet</span>
+                        <h3>Caminha pet floral</h3>
+                        <p>Um cantinho aconchegante para seu animalzinho.</p>
+                        <p class="preco">Consulte o preço</p>
+                        <a href="https://wa.me/5569992038657?text=Olá!%20Tenho%20interesse%20na%20Caminha%20pet%20floral." class="botao-produto" target="_blank" rel="noopener noreferrer">
+                            Tenho interesse
+                        </a>
+                    </div>
+                </article>
+
+                <!-- PRODUTO 4 -->
+                <article class="produto">
+                    <img src="imagens/IMG-20261115-WA0014.jpg" alt="Panos de prato com estampa de galinhas">
+                    <div class="produto-info">
+                        <span class="categoria">Cozinha</span>
+                        <h3>Panos de prato decorados</h3>
+                        <p>Detalhes artesanais para deixar sua cozinha especial.</p>
+                        <p class="preco">Consulte o preço</p>
+                        <a href="https://wa.me/5569992038657?text=Olá!%20Tenho%20interesse%20nos%20Panos%20de%20prato%20decorados." class="botao-produto" target="_blank" rel="noopener noreferrer">
+                            Tenho interesse
+                        </a>
+                    </div>
+                </article>
+
+                <!-- PRODUTO 5 -->
+                <article class="produto">
+                    <img src="imagens/IMG-20261115-WA0010.jpg" alt="Kit pet artesanal verde com estampa de folhas">
+                    <div class="produto-info">
+                        <span class="categoria">Linha pet</span>
+                        <h3>Kit pet verde floral</h3>
+                        <p>Kit pet tapete + caminha com estampa de folhas em tons naturais.</p>
+                        <p class="preco">Consulte o preço</p>
+                        <a href="https://wa.me/5569992038657?text=Olá!%20Tenho%20interesse%20no%20Kit%20pet%20verde%20floral." class="botao-produto" target="_blank" rel="noopener noreferrer">
+                            Tenho interesse
+                        </a>
+                    </div>
+                </article>
+
+                <!-- PRODUTO 6 -->
+                <article class="produto">
+                    <img src="imagens/IMG-20261115-WA0009.jpg" alt="Caminha pet redonda verde">
+                    <div class="produto-info">
+                        <span class="categoria">Linha pet</span>
+                        <h3>Caminha pet redonda</h3>
+                        <p>Uma opção confortável e delicada para seu pet.</p>
+                        <p class="preco">Consulte o preço</p>
+                        <a href="https://wa.me/5569992038657?text=Olá!%20Tenho%20interesse%20na%20Caminha%20pet%20redonda." class="botao-produto" target="_blank" rel="noopener noreferrer">
+                            Tenho interesse
+                        </a>
+                    </div>
+                </article>
+
+                <!-- PRODUTO 7 -->
+                <article class="produto">
+                    <img src="imagens/IMG-20261115-WA0012.jpg" alt="Toalha de cozinha com estampa de limões">
+                    <div class="produto-info">
+                        <span class="categoria">Cozinha</span>
+                        <h3>Bate mão e Toalha decorada de limões</h3>
+                        <p>Uma combinação de delicadeza e praticidade.</p>
+                        <p class="preco">Consulte o preço</p>
+                        <a href="https://wa.me/5569992038657?text=Olá!%20Tenho%20interesse%20na%20Toalha%20decorada%20de%20limões." class="botao-produto" target="_blank" rel="noopener noreferrer">
+                            Tenho interesse
+                        </a>
+                    </div>
+                </article>
+
+                <!-- PRODUTO 8 (COM GALERIA) -->
+                <article class="produto" id="produto-2">
+                    <div class="galeria-container">
+                        <button class="botao-seta seta-esq" onclick="mudarSlide('produto-2', -1)" aria-label="Foto anterior">❮</button>
+                        <img src="imagens/IMG-20261117-WA0020.jpg" 
+                             alt="Conjunto de sousplat decorado" 
+                             class="foto-galeria" 
+                             data-fotos="imagens/IMG-20261117-WA0020.jpg, imagens/IMG-20261117-WA0019.jpg" 
+                             data-indice="0">
+                        <button class="botao-seta seta-dir" onclick="mudarSlide('produto-2', 1)" aria-label="Próxima foto">❯</button>
+                    </div>
+                    <div class="produto-info">
+                        <span class="categoria">Decoração</span>
+                        <h3>Kit jogo sousplat em tela decorado</h3>
+                        <p>Peças decorativas para deixar a sua mesa ainda mais bonita.</p>
+                        <p class="preco">Consulte o preço</p>
+                        <a href="https://wa.me/5569992038657?text=Olá!%20Tenho%20interesse%20no%20Kit%20jogo%20sousplat%20em%20tela%20decorado." class="botao-produto" target="_blank" rel="noopener noreferrer">
+                            Tenho interesse
+                        </a>
+                    </div>
+                </article>
+
+                <!-- PRODUTO 9 -->
+                <article class="produto">
+                    <img src="imagens/IMG-20261115-WA0015.jpg" alt="Jogo americano retangular feito em tela">
+                    <div class="produto-info">
+                        <span class="categoria">Decoração</span>
+                        <h3>Jogo americano retangular feito em tela</h3>
+                        <p>Perfeito para a decoração da sua mesa.</p>
+                        <p class="preco">Consulte o preço</p>
+                        <a href="https://wa.me/5569992038657?text=Olá!%20Tenho%20interesse%20no%20Jogo%20americano%20retangular%20feito%20em%20tela." class="botao-produto" target="_blank" rel="noopener noreferrer">
+                            Tenho interesse
+                        </a>
+                    </div>
+                </article>
+
+                <!-- PRODUTO 10 (COM GALERIA) -->
+                <article class="produto" id="produto-3">
+                    <div class="galeria-container">
+                        <button class="botao-seta seta-esq" onclick="mudarSlide('produto-3', -1)" aria-label="Foto anterior">❮</button>
+                        <img src="imagens/20261115_165157.jpg" 
+                             alt="Kit jogo sousplat em tela especial" 
+                             class="foto-galeria" 
+                             data-fotos="imagens/20261115_165157.jpg, imagens/20261115_165355.jpg, imagens/20261115_165431.jpg" 
+                      data-indice="0">
+                        <button class="botao-seta seta-dir" onclick="mudarSlide('produto-3', 1)" aria-label="Próxima foto">❯</button>
+                    </div>
+                    <div class="produto-info">
+                        <span class="categoria">Decoração</span>
+                        <h3>Kit jogo sousplat em tela especial</h3>
+                        <p>Peças artesanais exclusivas para compor sua mesa posta.</p>
+                        <p class="preco">Consulte o preço</p>
+                        <a href="https://wa.me/5569992038657?text=Olá!%20Tenho%20interesse%20no%20Kit%20jogo%20sousplat%20em%20tela%20especial." class="botao-produto" target="_blank" rel="noopener noreferrer">
+                            Tenho interesse
+                        </a>
+                    </div>
+                </article>
+
+                <!-- PRODUTO 11 (COM GALERIA) -->
+                 <article class="produto" id="produto-4">
+                    <div class="galeria-container">
+                    <button class="botao-seta seta-esq" onclick="mudarSlide('produto-4',-1)" aria-label="Próxima foto">‹</button>
+                    <img src="imagens/IMG-20261120-WA0012.jpg"
+                        alt="Kit Jogo Americano Natalino"
+                        class="foto-galeria"
+                        data-fotos="imagens/IMG-20261120-WA0012.jpg, imagens/IMG-20261120-WA0013.jpg"
+                        data-indice="0">
+                    <button class="botao-seta seta-dir" onclick="mudarSlide('produto-4',1)" aria-label="Próxima foto">›</button>
+                    </div>
+                    <div class="produto-info">
+                        <span class="categoria">Decoração</span>
+                        <h3>Kit de Jogo Americano Natalino Decorado</h3>
+                        <hr>
+                        <p>Uma ótima opção para deixar a sua mesa maravilhosa e muito bonita.</p>
+                        </hr>
+                        <p class="preco">Consulte o preço</p>
+                        <a href="https://wa.me/5569992038657?text=Olá!%20Tenho%20interesse%20no%20Kit%20jogo%20sousplat%20em%20tela%20especial." class="botao-produto" target="_blank"rel="noopener noreferrer">
+                            Tenho interesse
+                        </a>
+                    </div>
+                 </article>
+            </div>
+        </section>
+
+        <!-- SOBRE NÓS -->
+        <section id="sobre" class="sobre">
+            <p class="etiqueta">NOSSA HISTÓRIA</p>
+            <h2>Sobre nós</h2>
+            <p>
+                A Vera's Arte Casa nasceu do carinho pelo artesanato e pela beleza dos pequenos detalhes. Cada peça é preparada com cuidado, dedicação e amor pelo trabalho manual.
+            </p>
+        </section>
+
+        <!-- CONTATO -->
+        <section id="contato" class="contato">
+            <p class="etiqueta">FALE CONOSCO</p>
+            <h2>Gostou de alguma peça?</h2>
+            <p>
+                Entre em contato para consultar valores, disponibilidade e fazer sua encomenda.
+            </p>
+            <a href="https://wa.me/5569992038657?text=Olá!%20Vim%20pelo%20site%20da%20Vera's%20Arte%20Casa%20e%20gostaria%20de%20mais%20informações." class="botao" target="_blank" rel="noopener noreferrer">
+                Conversar pelo WhatsApp
+            </a>
+        </section>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <img src="imagens/logotipo.png" alt="Logomarca Vera's Arte Casa" class="logo-rodape">
+        <h3>Vera's Arte Casa</h3>
+        <p>&copy; 2026 Todos os direitos reservados.</p>
+        <p>Feito com ❤️ por Vera.</p>
+    </footer>
+
+    <!-- JANELA MODAL PARA ZOOM DA IMAGEM -->
+    <div id="modal-imagem" class="modal">
+        <span class="fechar">&times;</span>
+        <img class="modal-conteudo" id="img01" alt="Imagem ampliada">
+        <div id="legenda"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

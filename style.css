@@ -418,3 +418,17 @@ footer p {
 .produto-info .botao-produto {
     margin-top: 0;
 }
+
+.galeria-container,
+.foto-galeria {
+    width: 100%;
+    height: 250px; /* Ajuste esse valor para ficar igual à altura dos outros cards */
+    object-fit: cover;
+    display: block;
+}
+
+.produtos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+}
